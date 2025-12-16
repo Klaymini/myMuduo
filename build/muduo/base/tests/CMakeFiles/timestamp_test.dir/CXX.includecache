@@ -1,0 +1,24 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../muduo/base/Timestamp.h
+copyable.h
+../muduo/base/copyable.h
+stdint.h
+-
+string
+-
+
+../muduo/base/copyable.h
+
+/home/klay/muduo-tutorial/myMuduo/muduo/base/tests/Timestamp_test.cc
+Timestamp.h
+/home/klay/muduo-tutorial/myMuduo/muduo/base/tests/Timestamp.h
+iostream
+-
+

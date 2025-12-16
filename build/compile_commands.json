@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/home/klay/muduo-tutorial/myMuduo/build/muduo/base",
+  "command": "/usr/bin/g++     -std=c++11 -pthread -g -O2 -g   -o CMakeFiles/mymuduo_base.dir/Timestamp.cc.o -c /home/klay/muduo-tutorial/myMuduo/muduo/base/Timestamp.cc",
+  "file": "/home/klay/muduo-tutorial/myMuduo/muduo/base/Timestamp.cc"
+},
+{
+  "directory": "/home/klay/muduo-tutorial/myMuduo/build/muduo/base/tests",
+  "command": "/usr/bin/g++   -I/home/klay/muduo-tutorial/myMuduo/muduo/base   -std=c++11 -pthread -g -O2 -g   -o CMakeFiles/timestamp_test.dir/Timestamp_test.cc.o -c /home/klay/muduo-tutorial/myMuduo/muduo/base/tests/Timestamp_test.cc",
+  "file": "/home/klay/muduo-tutorial/myMuduo/muduo/base/tests/Timestamp_test.cc"
+}
+]

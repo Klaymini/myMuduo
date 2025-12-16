@@ -1,0 +1,1 @@
+/usr/bin/g++   -std=c++11 -pthread -g -O2 -g  -rdynamic CMakeFiles/timestamp_test.dir/Timestamp_test.cc.o  -o timestamp_test  ../libmymuduo_base.a 

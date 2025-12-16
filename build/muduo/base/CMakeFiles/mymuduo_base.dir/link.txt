@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmymuduo_base.a  CMakeFiles/mymuduo_base.dir/Timestamp.cc.o
+/usr/bin/ranlib libmymuduo_base.a
